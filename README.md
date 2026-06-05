@@ -1,4 +1,4 @@
-# fuel-optimizer
+# The Fuel Optimizer: A data-driven numerical framework for formulation of  aviation turbine fuel
 
 A Synthetic Aviation Turbine Fuel (SATF) blend optimizer that uses pre-trained neural networks and a Genetic Algorithm (GA) to find fuel formulations that minimize aircraft engine emissions while satisfying fuel property constraints. The optimizer emphasizes **exploration over exploitation** — producing diverse high-quality solutions to map the SATF design space rather than converging on a single optimum.
 
